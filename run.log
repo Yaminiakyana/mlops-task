@@ -1,0 +1,95 @@
+2026-08-03 16:05:06,820 - INFO - Job started
+2026-08-03 16:05:06,821 - INFO - Configuration loaded successfully
+2026-08-03 16:05:06,821 - INFO - Seed=42, Window=5, Version=v1
+2026-08-03 16:05:06,835 - INFO - Rows loaded: 10000
+2026-08-03 16:08:17,183 - INFO - Job started
+2026-08-03 16:08:17,183 - INFO - Configuration loaded successfully
+2026-08-03 16:08:17,183 - INFO - Seed=42, Window=5, Version=v1
+2026-08-03 16:08:17,198 - INFO - Rows loaded: 10000
+2026-08-03 16:08:17,198 - INFO - Computing rolling mean...
+2026-08-03 16:08:17,200 - INFO - Generating signals...
+2026-08-03 16:08:17,200 - INFO - Processing completed.
+2026-08-03 16:08:17,200 - INFO - Processed data:
+2026-08-03 16:15:21,018 - INFO - Job started
+2026-08-03 16:15:21,018 - INFO - Configuration loaded successfully
+2026-08-03 16:15:21,018 - INFO - Seed=42, Window=5, Version=v1
+2026-08-03 16:15:21,034 - INFO - Rows loaded: 10000
+2026-08-03 16:15:21,034 - INFO - Computing rolling mean...
+2026-08-03 16:15:21,036 - INFO - Generating signals...
+2026-08-03 16:15:21,036 - INFO - Processing completed.
+2026-08-03 16:15:21,036 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.4989), 'latency_ms': 18, 'seed': 42, 'status': 'success'}
+2026-08-03 16:15:21,036 - INFO - Job completed successfully.
+2026-08-03 16:15:21,036 - INFO - Processed data:
+2026-08-03 16:18:47,676 - INFO - Job started
+2026-08-03 16:18:47,677 - INFO - Configuration loaded successfully
+2026-08-03 16:18:47,677 - INFO - Seed=42, Window=5, Version=v1
+2026-08-03 16:18:47,678 - ERROR - Job failed
+Traceback (most recent call last):
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/run.py", line 35, in load_dataset
+    df = pd.read_csv(input_path)
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/venv/lib/python3.13/site-packages/pandas/io/common.py", line 930, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'data.csv'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/run.py", line 123, in main
+    df = load_dataset(args.input)
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/run.py", line 40, in load_dataset
+    raise FileNotFoundError("Input file not found.")
+FileNotFoundError: Input file not found.
+2026-08-03 16:20:24,417 - INFO - Job started
+2026-08-03 16:20:24,418 - ERROR - Job failed
+Traceback (most recent call last):
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/run.py", line 114, in main
+    config = load_config(args.config)
+  File "/Users/akyanayamini/iCloud Drive (Archive)/Documents/AIML/DL/mlops_task/run.py", line 25, in load_config
+    raise ValueError(f"Missing required config field: {field}")
+ValueError: Missing required config field: window
+2026-08-03 16:22:14,360 - INFO - Job started
+2026-08-03 16:22:14,361 - INFO - Configuration loaded successfully
+2026-08-03 16:22:14,361 - INFO - Seed=42, Window=5, Version=v1
+2026-08-03 16:22:14,377 - INFO - Rows loaded: 10000
+2026-08-03 16:22:14,377 - INFO - Computing rolling mean...
+2026-08-03 16:22:14,379 - INFO - Generating signals...
+2026-08-03 16:22:14,380 - INFO - Processing completed.
+2026-08-03 16:22:14,380 - INFO - metrics.json written successfully
+2026-08-03 16:22:14,380 - INFO - Job finished successfully
+2026-08-03 16:22:14,380 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.4989), 'latency_ms': 19, 'seed': 42, 'status': 'success'}
+2026-08-03 16:22:14,380 - INFO - Job completed successfully.
+2026-08-03 16:22:14,380 - INFO - Processed data:
+2026-08-03 16:32:56,570 - INFO - Job started
+2026-08-03 16:32:56,572 - INFO - Random seed set to 42
+2026-08-03 16:32:56,572 - INFO - Configuration loaded successfully
+2026-08-03 16:32:56,572 - INFO - Seed=42, Window=5, Version=v1
+2026-08-03 16:32:56,584 - INFO - Rows loaded: 10000
+2026-08-03 16:32:56,585 - INFO - Computing rolling mean...
+2026-08-03 16:32:56,588 - INFO - Generating signals...
+2026-08-03 16:32:56,588 - INFO - Processing completed.
+2026-08-03 16:32:56,589 - INFO - metrics.json written successfully
+2026-08-03 16:32:56,589 - INFO - Job finished successfully
+2026-08-03 16:32:56,589 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.4989), 'latency_ms': 17, 'seed': 42, 'status': 'success'}
+2026-08-03 16:32:56,589 - INFO - Job completed successfully.
+2026-08-03 16:32:56,589 - INFO - Processed data:
